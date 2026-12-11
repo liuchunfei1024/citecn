@@ -1,0 +1,5 @@
+# CITE 2027 中国电子信息博览会
+User-agent: *
+Allow: /
+
+Sitemap: https://www.citecn.com/sitemap.xml
